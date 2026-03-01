@@ -1,9 +1,9 @@
 const puppeteer = require('puppeteer');
 const TelegramBot = require('node-telegram-bot-api');
 
-const URL =  process.env.URL; "https://in.bookmyshow.com/sports/mumbai-icc-men-s-t20-wc-2026/ET00473561";
-const BOT_TOKEN = process.env.BOT;  "8795085967:AAFQQG8WIPoasDhVtl0kGcs3Hkx6u7bZn2Y";
-const CHAT_ID = process.env.CHAT; "725563475";
+const URL =  "https://in.bookmyshow.com/sports/mumbai-icc-men-s-t20-wc-2026/ET00473561";
+const BOT_TOKEN =   "8795085967:AAFQQG8WIPoasDhVtl0kGcs3Hkx6u7bZn2Y";
+const CHAT_ID = "725563475";
 
 const bot = new TelegramBot(BOT_TOKEN);
 
