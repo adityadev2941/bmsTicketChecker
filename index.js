@@ -25,7 +25,9 @@ async function checkTickets() {
             "Chrome/120.0.0.0 Safari/537.36"
         );
 
-        await page.goto(URL, { waitUntil: 'networkidle2', timeout: 60000 });
+        await page.setViewport({ width: 1280, height: 800 });
+        
+        await page.goto(URL, { waitUntil: 'domcontentloaded', timeout: 90000 });
 
         const pageText = await page.evaluate(() => document.body.innerText);
 
